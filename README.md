@@ -4,12 +4,15 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PROFILE;BUILD.+SHIP.+REPEAT.;MISSION+IN+PROGRESS" alt="Welcome to My Profile" />
 
-### ★ ★ ★ ★ ★ ☆
-`WANTED LEVEL` · `DEVELOPER MODE` · `INDONESIA`
+<!-- ### ★ ★ ★ ★ ★ ☆ -->
+`WANTED LEVEL` · `TECH ENTHUSIAST` · `INDONESIA`
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,kotlin,dart,js,dotnet&perline=6&theme=dark" alt="Technology arsenal" />
+</div>
 
 </div>
 
-## PLAYER PROFILE
+<!-- ## PLAYER PROFILE
 
 ```yaml
 player: Muhammad Abid Misbahuddin
@@ -18,16 +21,13 @@ class: Tech Enthusiast
 location: Indonesia
 interests: AI Agents, Automation, Mobile, Frontend, Backend
 status: Building the next mission
-```
+``` -->
 
-## WEAPONS & ARSENAL
+<!-- ## WEAPONS & ARSENAL -->
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=java,kotlin,dart,js,dotnet&perline=6&theme=dark" alt="Technology arsenal" />
-</div>
+<!-- ## PLAYER STATISTICS -->
 
-## PLAYER STATISTICS
-
+##
 <div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abidmuhammad24&show_icons=true&hide_border=true&bg_color=191126&title_color=ff69b4&text_color=ffe4f2&icon_color=ffad66" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abidmuhammad24&layout=compact&hide_border=true&bg_color=191126&title_color=ff69b4&text_color=ffe4f2" alt="Top languages" />
@@ -35,5 +35,6 @@ status: Building the next mission
 <img width="98%" src="https://streak-stats.demolab.com?user=abidmuhammad24&hide_border=true&background=191126&ring=FF69B4&fire=FFAD66&currStreakLabel=FF69B4&sideLabels=FF69B4&currStreakNum=FFE4F2&sideNums=FFE4F2&dates=C9A7DA" alt="Contribution streak" />
 </div>
 
+##
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24113d,50:e83e99,100:ffad66&height=120&section=footer" />
 </div>
