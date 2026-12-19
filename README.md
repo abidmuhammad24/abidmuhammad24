@@ -20,15 +20,6 @@ interests: AI Agents, Automation, Mobile, Frontend, Backend
 status: Building the next mission
 ```
 
-## ACTIVE MISSIONS
-
-| Mission | Objective | Status |
-| :--- | :--- | :--- |
-| [CREWBIT](https://github.com/Crewbit-Agent/crewbit) | Lightweight, self-hosted, agent-agnostic AI software development | 🟣 In progress |
-| [MACZY](https://github.com/abidmuhammad24/Maczy) | Mac be Eazy | 🟣 In progress |
-| [CUSTOM ALERT](https://github.com/abidmuhammad24/CustomAlert) | Customizable Android notification dialogs | 🟢 Mission Success |
-| [RUPIKA BOT](https://github.com/abidmuhammad24/RUPIKA-BOT) | Telegram automation for stock image production | 🟢 Mission Success |
-
 ## WEAPONS & ARSENAL
 
 <div align="center">
