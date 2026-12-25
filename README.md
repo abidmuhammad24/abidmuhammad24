@@ -1,11 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24113d,50:e83e99,100:ffad66&height=230&section=header&text=GITHUB%20PROFILE&fontSize=65&fontColor=ffffff&animation=fadeIn&desc=MUHAMMAD%20ABID%20MISBAHUDDIN&descAlignY=72" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24113d,50:e83e99,100:ffad66&height=230&section=header&text=GITHUB%20PROFILE&fontSize=65&fontColor=ffffff&animation=fadeIn&desc=MUHAMMAD%20ABID&descAlignY=72" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PROFILE;BUILD.+SHIP.+REPEAT.;MISSION+IN+PROGRESS" alt="Welcome to My Profile" />
 
 <!-- ### ★ ★ ★ ★ ★ ☆ -->
-`WANTED LEVEL` · `TECH ENTHUSIAST` · `INDONESIA`
+`TECH ENTHUSIAST` · `INDONESIA`
 <div align="center">
 <img src="https://skillicons.dev/icons?i=java,kotlin,dart,js,dotnet&perline=6&theme=dark" alt="Technology arsenal" />
 </div>
